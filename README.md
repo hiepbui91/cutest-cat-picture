@@ -4,8 +4,8 @@
 
 # Cutest Cat Picture Showdown
 
-One AI-generated picture of a cat, drawn by a small Python program with
-PIL — no copied images, no network, fully deterministic.
+One AI-generated picture of a cat, drawn by a small pure-stdlib Python
+program — no PIL, no copied images, no network, fully deterministic.
 
 The picture: a tiny orange tabby kitten peeking out of a cardboard box,
 two paws draped over the edge, big glossy eyes, a "meow!" speech bubble,
